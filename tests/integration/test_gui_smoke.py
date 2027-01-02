@@ -8,7 +8,7 @@ class GuiSmokeTests(unittest.TestCase):
     def test_preflight_and_all_render_modes_through_gui(self):
         os.environ.setdefault(
             "PDF2WORD_SOFFICE",
-            "/Users/localuser/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/soffice",
+            "/Users/raelon/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/soffice",
         )
         os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
         from PySide6.QtCore import QTimer
