@@ -6,7 +6,7 @@
 
 ## 2. 当前状态
 
-- 项目：`/Users/raelon/Documents/Projects/PDF-to-Word`
+- 项目：`/Users/localuser/Documents/Projects/PDF-to-Word`
 - 分支：`main`；当前 HEAD：`32e4bdd`
 - 工作区：交接前为 clean；最近稳定标签：`v1.0.8-page-numbers`
 - 已完成：Native pdfplumber 解析、IR 1.5、四种渲染模式、验证引擎、LibreOffice 视觉闭环、PySide6 GUI、跨平台启动脚本、Attention 论文回归链路。
@@ -47,7 +47,7 @@ GUI 当前是“左 PDF / 右 DOCX 渲染图”的对比预览，不是内嵌 Wo
 ## 6. 复测命令
 
 ```bash
-cd /Users/raelon/Documents/Projects/PDF-to-Word
+cd /Users/localuser/Documents/Projects/PDF-to-Word
 ./scripts/cli.sh convert NIPS-2017-attention-is-all-you-need-Paper.pdf --mode editable --out workspace/jobs/current/editable.docx --dump-ir
 ./scripts/cli.sh convert NIPS-2017-attention-is-all-you-need-Paper.pdf --mode positioned --out workspace/jobs/current/positioned.docx
 ./scripts/cli.sh convert NIPS-2017-attention-is-all-you-need-Paper.pdf --mode hybrid --out workspace/jobs/current/hybrid.docx
@@ -61,7 +61,7 @@ GUI 验收顺序：拖入 PDF -> 预检 -> 选择四种模式逐一转换 -> 查
 ## 7. 下一班模型可直接使用的提示词
 
 ```text
-你接手的是 /Users/raelon/Documents/Projects/PDF-to-Word。目标是把 Attention Is All You Need 全 11 页做成可交付的 PDF->DOCX 工具：positioned 负责视觉保真，editable 负责文本/表格编辑，hybrid/fidelity 负责视觉证明。先读取 README、docs/QUALITY_REPORT.md、docs/PLATFORM.md、git status/log 和当前代码，保留用户已有修改；不要凭旧报告宣布完成。
+你接手的是 /Users/localuser/Documents/Projects/PDF-to-Word。目标是把 Attention Is All You Need 全 11 页做成可交付的 PDF->DOCX 工具：positioned 负责视觉保真，editable 负责文本/表格编辑，hybrid/fidelity 负责视觉证明。先读取 README、docs/QUALITY_REPORT.md、docs/PLATFORM.md、git status/log 和当前代码，保留用户已有修改；不要凭旧报告宣布完成。
 
 硬性约束：
 1. 每轮先提出一个可验证假设，只改最小范围；先 focused test，再 full unittest，再跑 Attention 四模式端到端。
