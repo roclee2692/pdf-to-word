@@ -9,7 +9,7 @@ description = "Local-first PDF to editable Word reconstruction pipeline."
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "Apache-2.0" }
-authors = [{ name = "Raelon" }]
+authors = [{ name = "contributor" }]
 # Pinned for v1.0.0-mvp reproducibility (see requirements.txt).
 dependencies = [
   "pydantic==2.13.4",
